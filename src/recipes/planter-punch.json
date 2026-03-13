@@ -1,0 +1,44 @@
+{
+    "name": "Planters Punch",
+    "description": "Ein klassischer, fruchtiger Rum-Cocktail mit einer ausgewogenen Mischung aus süßen und sauren Aromen, perfekt für warme Tage oder als erfrischender Drink für jede Gelegenheit.",
+    "github": "MrToWy",
+    "ingredients": [
+        {
+            "quantity": "50",
+            "measure": "ml",
+            "ingredient": "Rum"
+        },
+        {
+            "quantity": "60",
+            "measure": "ml",
+            "ingredient": "Ananassaft"
+        },
+        {
+            "quantity": "10ml",
+            "measure": "ml",
+            "ingredient": "Grenadine"
+        },
+        {
+            "quantity": "10",
+            "measure": "ml",
+            "ingredient": "Zitronensaft"
+        },
+        {
+            "quantity": "",
+            "measure": "",
+            "ingredient": "Eiswürfel"
+        }
+    ],
+    "directions": [
+        "Alle Zutaten in einen Cocktail-Shaker geben.",
+        "Mit Eis füllen und kräftig schütteln.",
+        "In ein Cocktailglas geben."
+    ],
+    "image": "planter-punch.png",
+    "keywords": [
+        "rum",
+        "alkoholisch",
+        "fruchtig",
+        "vegan"
+    ]
+}
