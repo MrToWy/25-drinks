@@ -1,0 +1,50 @@
+{
+    "name": "Porn Star Martini",
+    "description": "Ein fruchtiger, süßer Cocktail mit einem Hauch von Vanille und einem Schuss Prosecco als Begleitung.",
+    "github": "MrToWy",
+    "ingredients": [
+        {
+            "quantity": "40",
+            "measure": "ml",
+            "ingredient": "Wodka"
+        },
+        {
+            "quantity": "40",
+            "measure": "ml",
+            "ingredient": "Passoa"
+        },
+        {
+            "quantity": "5",
+            "measure": "ml",
+            "ingredient": "Vanille-Sirup"
+        },
+        {
+            "quantity": "40ml",
+            "measure": "ml",
+            "ingredient": "Sekt"
+        },
+        {
+            "quantity": "10",
+            "measure": "ml",
+            "ingredient": "Zitronensaft"
+        },
+        {
+            "quantity": "",
+            "measure": "",
+            "ingredient": "Eiswürfel"
+        }
+    ],
+    "directions": [
+        "Alle Zutaten in einen Cocktail-Shaker geben.",
+        "Mit Eis füllen und kräftig schütteln.",
+        "In ein Cocktailglas geben."
+    ],
+    "image": "porn-star-martini.png",
+    "keywords": [
+        "vodka",
+        "vanille",
+        "alkoholisch",
+        "fruchtig",
+        "vegan"
+    ]
+}
